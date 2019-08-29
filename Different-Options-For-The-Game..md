@@ -1,2 +1,2 @@
 I could move the white ball with the mouse or keys.
-However I believe that moving the ball with the mouse would make the game too easy, as I can decide how the fast the ball moves with the keys, but if I delay how the white ball moves with the mouse it will make the game less fun, making using keys the better choice to make the game a challenge but fun.
+However I believe that moving the ball with the mouse would make the game too easy, I can decide how the fast the ball moves with the keys but I can't do the same with the mouse because if I delay how the white ball moves with the mouse it will make the game less fun, making using keys the better choice to make the game a challenge but fun.
