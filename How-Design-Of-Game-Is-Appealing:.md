@@ -1,2 +1,2 @@
-It is easy to see which balls score points give points and which you need to avoid, this is because generally red is used as a color to signify a loss in games (e.g a loss of health, a loss of money or just like in my game, a loss of points)
+It is easy to see which balls give points and which you need to avoid, this is because generally red is used as a color to signify a loss in games (e.g a loss of health, a loss of money or just like in my game, a loss of points).
 The player can then easily identify that blue balls are good for the player and will give them points.
