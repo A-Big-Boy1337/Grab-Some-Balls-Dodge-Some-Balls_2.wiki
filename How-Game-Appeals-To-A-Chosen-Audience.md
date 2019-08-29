@@ -1,0 +1,3 @@
+This game can appeal to most audiences, this is because it is easy to understand how to play the game, however the game is (at least intended to be) fun enough to keep players coming back to the game.
+
+The language used in the instructions is simple so anyone can understand how to play the game, the range of people that can successfully enjoy this game is huge, anyone from younger children to elderly people can enjoy the game.
