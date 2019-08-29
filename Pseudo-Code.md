@@ -32,3 +32,22 @@ Timer (TmrBalls_Tick) // Code in here is repeated for every tick of the timer (e
                       // Move planets across screen
 Redraw PnlGame
 If a ball hits the left of the screen
+Place planet back at right of PnlGame
+
+Timer (TmrWhiteBall_Tick)
+If up arrow is pressed then
+if white ball is too close to top of PnlGame
+bounce white ball backwards to keep it in game area
+else
+move spaceship 10 up
+If down arrow is pressed then 
+if whiteball is too close to bottom of PnlGame 
+the bounce white ball backwards to keep it in game area.
+
+If a red ball collides with white ball
+Take a life 
+If blue ball collides with white ball
+add a point to score
+
+If lives = 0 then stop the game (by stopping the timers)
+Display "You lose"
