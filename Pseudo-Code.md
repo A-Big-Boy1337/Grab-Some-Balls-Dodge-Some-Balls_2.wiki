@@ -28,13 +28,13 @@ Paint (PnlGame_Paint)
 Draw the red and blue balls in PnlGame
 Draw the white circle
 
-Timer (TmrBalls_Tick) // Code in here is repeated for every tick of the timer (every 100 seconds)
+**Timer (TmrBalls_Tick)** // Code in here is repeated for every tick of the timer (every 100 seconds)
                       // Move planets across screen
 Redraw PnlGame
 If a ball hits the left of the screen
 Place planet back at right of PnlGame
 
-Timer (TmrWhiteBall_Tick)
+**Timer (TmrWhiteBall_Tick)**
 If up arrow is pressed then
 if white ball is too close to top of PnlGame
 bounce white ball backwards to keep it in game area
